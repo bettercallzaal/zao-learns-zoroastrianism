@@ -32,9 +32,9 @@ Zaal's public reply the same day: "Great question. 1 god. It's one of the first 
 
 Draft answer (Draft, Zaal to review):
 
-- One God, Ahura Mazda. This is Zaal's own answer in the thread.
+- One God. This is Zaal's own answer in the thread.
 - Needs Zaal: the video he said he would make on this. It is not made yet as far as this file knows.
-- Needs Zaal: whether to say more here, for example about the names people hear next to Ahura Mazda. Nothing is added on that until he writes it.
+- Needs Zaal: whether to name Ahura Mazda in the answer. The asker used that name; Zaal's reply did not. Nothing is added on that until he writes it.
 
 ## Questions with no source yet
 
