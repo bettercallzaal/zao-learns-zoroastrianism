@@ -28,7 +28,8 @@ main {
 
 nav {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 8px 20px;
   margin-bottom: 32px;
   font-size: 15px;
 }
@@ -75,6 +76,11 @@ a { color: var(--gold); }
 .answer p:last-child { margin-bottom: 0; }
 
 .empty { color: var(--muted); }
+
+h2.section { font-size: 22px; margin: 32px 0 12px; color: var(--gold); }
+
+.links { margin: 0 0 24px; padding-left: 20px; }
+.links li { margin-bottom: 8px; word-break: break-word; }
 
 @media (min-width: 720px) {
   main { padding-top: 56px; }
