@@ -5,7 +5,6 @@ Usage: python3 tools/add-photo.py <photo> <short-name>
 Writes photos/<short-name>.jpg and never changes the original.
 """
 import io
-import os
 import re
 import subprocess
 import sys
@@ -21,6 +20,8 @@ def clean_copy(source, target):
     with Image.open(source) as im:
         profile = im.info.get("icc_profile")
         im = ImageOps.exif_transpose(im)
+        if profile and im.mode == "RGBA":
+            im = im.convert("RGB")
         if profile and im.mode == "RGB":
             # Turn phone colours into web colours before the profile is dropped.
             im = ImageCms.profileToProfile(
@@ -31,12 +32,18 @@ def clean_copy(source, target):
         # Pixels only: a new image carries none of the old one's hidden data.
         out = Image.new("RGB", im.size)
         out.paste(im)
-        out.save(target, "JPEG", quality=85)
-    with Image.open(target) as made:
+        copy = io.BytesIO()
+        out.save(copy, "JPEG", quality=85)
+    with Image.open(copy) as made:
         extra = set(made.info) - {"jfif", "jfif_version", "jfif_unit", "jfif_density"}
         if len(made.getexif()) or extra:
-            os.remove(target)
             raise SystemExit("Stopped: hidden data was still in the copy. Nothing saved.")
+    try:
+        # "x" never writes over a file that is already there.
+        with open(target, "xb") as saved:
+            saved.write(copy.getvalue())
+    except FileExistsError:
+        raise SystemExit(f"Stopped: {target.name} is already there. Pick another name.")
 
 
 def main(argv):
@@ -44,8 +51,6 @@ def main(argv):
         raise SystemExit(__doc__ + "\nThe short name uses only a-z, 0-9 and dashes.")
     source = Path(argv[1]).expanduser()
     target = Path(__file__).resolve().parent.parent / "photos" / (argv[2] + ".jpg")
-    if target.exists():
-        raise SystemExit(f"Stopped: {target.name} is already there. Pick another name.")
     target.parent.mkdir(exist_ok=True)
     if source.suffix.lower() in (".heic", ".heif"):
         with tempfile.TemporaryDirectory() as tmp:
