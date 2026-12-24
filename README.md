@@ -14,7 +14,7 @@ Zaal answers the community's questions about Zoroastrianism around the 13th Worl
 
 ## How to ask
 
-Email zaal@thezao.com with the subject "Question for Zaal about Zoroastrianism", or reply to Zaal on Farcaster. Questions are open to anyone.
+Email info@thezao.com with the subject "Question for Zaal about Zoroastrianism", or reply to Zaal on Farcaster. Questions are open to anyone.
 
 ## Where it is online
 
