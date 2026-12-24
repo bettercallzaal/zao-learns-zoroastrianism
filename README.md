@@ -1,6 +1,6 @@
 # ZAO learns about Zoroastrianism
 
-Zaal answers the community's questions about Zoroastrianism around the 13th World Zoroastrian Congress (Singapore, 28 to 30 Dec 2026). Questions come by email to zaal@thezao.com. Answers land here as he writes them. Nothing in this repo is private.
+Zaal answers the community's questions about Zoroastrianism around the 13th World Zoroastrian Congress (Singapore, 28 to 30 Dec 2026). Questions come by email to info@thezao.com. Answers land here as he writes them. Nothing in this repo is private.
 
 ## What is covered
 
@@ -24,7 +24,7 @@ Live on GitHub Pages at https://bettercallzaal.github.io/zao-learns-zoroastriani
 
 A plain static site: HTML and one stylesheet, no framework, no JavaScript, no forms, no analytics, no third-party scripts.
 
-- `index.html` - the intro and the "Ask a question" button. The button opens an email to zaal@thezao.com; there is no hosted form.
+- `index.html` - the intro and the "Ask a question" button. The button opens an email to info@thezao.com; there is no hosted form.
 - `answers.html` - the list of answers, newest first.
 - `style.css` - shared styles (dark navy, gold accent, mobile first).
 
