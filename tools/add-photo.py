@@ -4,6 +4,7 @@
 Usage: python3 tools/add-photo.py <photo> <short-name>
 Writes photos/<short-name>.jpg and never changes the original.
 """
+import io
 import os
 import re
 import subprocess
@@ -11,14 +12,20 @@ import sys
 import tempfile
 from pathlib import Path
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageCms, ImageOps
 
 MAX_WIDTH = 1600
 
 
 def clean_copy(source, target):
     with Image.open(source) as im:
-        im = ImageOps.exif_transpose(im).convert("RGB")
+        profile = im.info.get("icc_profile")
+        im = ImageOps.exif_transpose(im)
+        if profile and im.mode == "RGB":
+            # Turn phone colours into web colours before the profile is dropped.
+            im = ImageCms.profileToProfile(
+                im, ImageCms.ImageCmsProfile(io.BytesIO(profile)), ImageCms.createProfile("sRGB"))
+        im = im.convert("RGB")
         if im.width > MAX_WIDTH:
             im = im.resize((MAX_WIDTH, round(im.height * MAX_WIDTH / im.width)))
         # Pixels only: a new image carries none of the old one's hidden data.
