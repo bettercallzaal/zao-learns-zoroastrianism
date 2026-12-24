@@ -8,7 +8,8 @@ Zaal answers the community's questions about Zoroastrianism around the 13th Worl
 |---|---|
 | `index.html` | Zaal's intro: who he is in the community and why he is going to the Congress |
 | `answers.html` | Zaal's answers, in his own words, newest first |
-| `questions/README.md` | Every question people have sent, anonymized, with its source. Agents collect questions; only Zaal writes answers |
+| `congress.html` | Zaal's guide to the Congress: links and resources, with the sources |
+| `questions/README.md` | Every question people have sent, anonymized unless asked in public, with its source. Agents collect questions; only Zaal writes answers |
 | Videos | Short videos made with Manuscripter, one per question. None published yet; each will be linked from its answer when it is out |
 
 ## How to ask
@@ -17,7 +18,7 @@ Email zaal@thezao.com with the subject "Question for Zaal about Zoroastrianism",
 
 ## Where it is online
 
-Not hosted yet. Until Zaal picks a host, open `index.html` from the file system to read it.
+Live on GitHub Pages at https://bettercallzaal.github.io/zao-learns-zoroastrianism/
 
 ## What the site is
 
