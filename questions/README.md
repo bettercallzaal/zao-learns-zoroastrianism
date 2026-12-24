@@ -10,7 +10,7 @@ Rules for this file:
 - No answer is drafted for Zaal. Not a summary, not a starting point.
 - Questions about the Singapore trip (travel, hotels, bookings) are not here. They live in a private repo.
 
-Last checked: 5 Dec 2026, a search of Zaal's notes, his email, and his public Farcaster replies and mentions from 1 Oct to 5 Dec 2026. Two questions were found so far. X was not searched (the search was unavailable that day). More will be added as people send them to zaal@thezao.com.
+Last checked: 5 Dec 2026, a search of Zaal's notes, his email, and his public Farcaster replies and mentions from 1 Oct to 5 Dec 2026. Two questions were found so far. X was not searched (the search was unavailable that day). More will be added as people send them to info@thezao.com.
 
 ## General questions
 
@@ -30,4 +30,4 @@ A longer answer is coming from Zaal.
 
 ## Questions with no source yet
 
-None. If you have a question about Zoroastrianism, send it to zaal@thezao.com.
+None. If you have a question about Zoroastrianism, send it to info@thezao.com.
